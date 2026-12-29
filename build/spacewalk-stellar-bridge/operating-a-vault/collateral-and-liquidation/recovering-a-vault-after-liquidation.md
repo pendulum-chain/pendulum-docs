@@ -1,5 +1,10 @@
 # Recovering a vault after liquidation
 
+{% hint style="danger" %}
+**Spacewalk is retired.** The bridge no longer operates and is not maintained anymore, so please don't send funds to its vaults. These pages are kept for reference only. See the [announcement](https://satoshipay.medium.com/vortex-accelerates-base-migration-global-corridors-and-the-era-of-agentic-commerce-7be5a59e2911) and [referendum 81](https://pendulum.polkassembly.io/referendum/81).
+{% endhint %}
+
+
 If a vault you operate gets liquidated, the collateral is confiscated. To make the vault operational again, you have to deposit new collateral and register it again. When a vault is liquidated, Spacewalk considers the locked tokens on Stellar to be lost. This means you can use the tokens that users locked in the vault’s Stellar account to retrieve new collateral. For this, you can either
 
 1. Trade the tokens for the collateral asset on a CEX, or

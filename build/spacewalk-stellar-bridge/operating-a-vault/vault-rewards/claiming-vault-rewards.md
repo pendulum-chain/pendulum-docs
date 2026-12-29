@@ -6,6 +6,11 @@ description: >-
 
 # Claiming Vault rewards
 
+{% hint style="danger" %}
+**Spacewalk is retired.** The bridge no longer operates and is not maintained anymore, so please don't send funds to its vaults. These pages are kept for reference only. See the [announcement](https://satoshipay.medium.com/vortex-accelerates-base-migration-global-corridors-and-the-era-of-agentic-commerce-7be5a59e2911) and [referendum 81](https://pendulum.polkassembly.io/referendum/81).
+{% endhint %}
+
+
 ### How to claim rewards for Spacewalk on Amplitude?
 
 1. Go to [https://polkadot.js.org/apps/](https://polkadot.js.org/apps/) and switch to **Amplitude** network from the network menu or directly click on this [link](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Frpc-amplitude.pendulumchain.tech#/extrinsics/decode).

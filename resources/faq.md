@@ -30,6 +30,8 @@ TX fees will be settled in Pendulums and Amplitudes native token PEN & AMPE, how
 
 **What is Spacewalk?**&#x20;
 
+Spacewalk is retired: the bridge no longer operates and is not maintained anymore. What it was:
+
 [Spacewalk ](https://medium.com/pendulum-chain/introducing-spacewalk-the-trust-minimized-bridge-between-stellar-and-pendulum-68ddbe7349a0)is a framework for trust-minimized and decentralized bridges. It enables Polkadot parachains to connect to various blockchains in a unified manner. Spacewalk solves multiple challenges that bridge builders encounter, such as connecting to chains that don’t support smart contracts or SPV. As an example we present a bridge to Stellar that supports multiple assets and stable coins and share our concept for bridging to other ecosystems like Celo or Solana.
 
 **What is a Polkadot parachain and how does this relate to Pendulum?**&#x20;
