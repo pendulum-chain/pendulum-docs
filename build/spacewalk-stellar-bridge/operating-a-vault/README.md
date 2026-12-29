@@ -4,6 +4,11 @@ description: Everything you need to know to set-up and run a Vault for Spacewalk
 
 # Operating a Vault client
 
+{% hint style="danger" %}
+**Spacewalk is retired.** The bridge no longer operates and is not maintained anymore, so please don't send funds to its vaults. These pages are kept for reference only. See the [announcement](https://satoshipay.medium.com/vortex-accelerates-base-migration-global-corridors-and-the-era-of-agentic-commerce-7be5a59e2911) and [referendum 81](https://pendulum.polkassembly.io/referendum/81).
+{% endhint %}
+
+
 ## Overview
 
 A Vault is an entity that provides bridging utilities to users. It achieves this, by provisioning the underlying infrastructure for bridging tokens.
